@@ -30,9 +30,3 @@ This project also includes a UI that can be used with any custom chess engine wi
 
 - **Customizable UI**: Configuration file to allow users to adjust the UI's appearance according to their preferences.
 - **Evaluation Bar**: Display an evaluation bar showing which side has the advantage.
-
-## Contributing
-
-pull requests are welcome. If you're planning to make major changes, please open an issue first to discuss your proposed changes.
-
-## License
