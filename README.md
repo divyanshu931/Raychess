@@ -36,5 +36,3 @@ This project also includes a UI that can be used with any custom chess engine wi
 pull requests are welcome. If you're planning to make major changes, please open an issue first to discuss your proposed changes.
 
 ## License
-
-This project is licensed under the [MIT License](https://choosealicense.com/licenses/mit/).
